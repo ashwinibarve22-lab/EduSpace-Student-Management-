@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2 class="logo">Edu<span>Space.</span></h2>
+
+            <p class="menu-title">MENU</p>
+
+            <a href="#" class="active">Dashboard</a>
+            <a href="#registration">Add Student</a>
+            <a href="#records">Student Records</a>
+
+            <div class="sidebar-bottom">
+                <h3>EduSpace</h3>
+                <p>Student Management Portal</p>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Section -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="header">
+
+                <div>
+                    <h1>Dashboard Overview</h1>
+                    <p>Welcome back, Admin!</p>
+                </div>
+
+                <div class="profile">
+                    <div class="profile-icon">A</div>
+                    <div>
+                        <strong>Admin</strong>
+                        <p>Administrator</p>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- Statistics -->
+            <section class="statistics">
+
+                <div class="stat-box">
+                    <p>Total Students</p>
+                    <h2 id="totalStudents">0</h2>
+                    <span>Registered students</span>
+                </div>
+
+                <div class="stat-box">
+                    <p>Latest Activity</p>
+                    <h2 id="latestActivity">--</h2>
+                    <span>Last added student</span>
+                </div>
+
+                <div class="stat-box">
+                    <p>Portal Status</p>
+                    <h2>Active</h2>
+                    <span>System running</span>
+                </div>
+
+            </section>
+
+
+            <!-- Registration Form -->
+            <section class="content-card" id="registration">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Register New Student</h2>
+                        <p>Fill in the information to add a student.</p>
+                    </div>
+                    <span class="tag">NEW ENTRY</span>
+                </div>
+
+                <form id="studentForm">
+
+                    <div class="input-group">
+
+                        <div>
+                            <label>Student Name</label>
+                            <input type="text" id="name"
+                                placeholder="Enter student name" required>
+                        </div>
+
+                        <div>
+                            <label>Roll Number</label>
+                            <input type="text" id="rollno"
+                                placeholder="Enter roll number" required>
+                        </div>
+
+                        <div>
+                            <label>Mobile Number</label>
+                            <input type="tel" id="mobile"
+                                placeholder="Enter mobile number"
+                                pattern="[0-9]{10}" maxlength="10" required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="add-btn">
+                            + Add Student
+                        </button>
+
+                        <button type="reset" class="reset-btn">
+                            Reset
+                        </button>
+                    </div>
+
+                </form>
+
+            </section>
+
+
+            <!-- Student Records -->
+            <section class="content-card" id="records">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Student Directory</h2>
+                        <p>Manage all registered student information.</p>
+                    </div>
+
+                    <input type="text" id="search"
+                        placeholder="Search student...">
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Roll Number</th>
+                                <th>Student Name</th>
+                                <th>Mobile Number</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="studentlist">
+
+                        </tbody>
+
+                    </table>
+
+                    <p id="emptyMessage">No student records available yet.</p>
+
+                </div>
+
+            </section>
+
+
+            <footer>
+                © 2026 EduSpace | Student Management System
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
